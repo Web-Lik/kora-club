@@ -200,16 +200,16 @@
     return pmProduct.price + " " + t(UI.dh);
   }
 
-  // Affiche les modèles selon la position du curseur (fondu entre deux âges)
+  // Affiche le modèle de l'âge le plus proche (un seul modèle visible, pas de fondu fantôme)
   function updateModelSlider() {
     var list = CFG.models || [];
     if (!list.length || !pmRange) return;
     var v = parseFloat(pmRange.value);
     if (isNaN(v)) v = 0;
-    pmModelImgs.forEach(function (img, i) {
-      img.style.opacity = String(clamp(1 - Math.abs(v - i), 0, 1));
-    });
     var idx = clamp(Math.round(v), 0, list.length - 1);
+    pmModelImgs.forEach(function (img, i) {
+      img.style.opacity = i === idx ? "1" : "0";
+    });
     var ar = lang === "ar";
     var m = list[idx];
     if (pmAge) pmAge.textContent = ar ? m.age.ar : m.age.fr;
