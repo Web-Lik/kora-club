@@ -98,13 +98,14 @@ window.KORA_CONFIG = {
   ],
 
   /* modèles par âge : affichés quand on clique sur un maillot.
-     Le curseur du popup fait grandir le modèle de l'enfant à l'adulte. */
+     Le curseur du popup fait grandir le modèle de l'enfant à l'adulte.
+     img = maillot domicile (vert), imgAway = maillot extérieur (noir). */
   models: [
-    { age: { fr: "6 ans", ar: "6 سنين" }, size: "6", cm: "116 cm", img: "assets/model-06.webp" },
-    { age: { fr: "10 ans", ar: "10 سنين" }, size: "10", cm: "140 cm", img: "assets/kid.webp" },
-    { age: { fr: "12 ans", ar: "12 سنة" }, size: "12", cm: "152 cm", img: "assets/model-12.webp" },
-    { age: { fr: "18 ans", ar: "18 سنة" }, size: "M", cm: "174-180 cm", img: "assets/model-18.webp" },
-    { age: { fr: "Adulte", ar: "كبير" }, size: "L", cm: "180-186 cm", img: "assets/man.webp" }
+    { age: { fr: "6 ans", ar: "6 سنين" }, size: "6", cm: "116 cm", img: "assets/model-06.webp", imgAway: "assets/model-06-away.webp" },
+    { age: { fr: "10 ans", ar: "10 سنين" }, size: "10", cm: "140 cm", img: "assets/kid.webp", imgAway: "assets/jersey-away.webp" },
+    { age: { fr: "12 ans", ar: "12 سنة" }, size: "12", cm: "152 cm", img: "assets/model-12.webp", imgAway: "assets/model-12-away.webp" },
+    { age: { fr: "18 ans", ar: "18 سنة" }, size: "M", cm: "174-180 cm", img: "assets/model-18.webp", imgAway: "assets/model-18-away.webp" },
+    { age: { fr: "Adulte", ar: "كبير" }, size: "L", cm: "180-186 cm", img: "assets/man.webp", imgAway: "assets/model-adult-away.webp" }
   ],
 
   /* floquage : nom + numéro dans le dos */
