@@ -246,7 +246,7 @@ html[dir="rtl"] .product h3{font-family:var(--font-ar);font-weight:900;line-heig
 html[dir="rtl"] .field{letter-spacing:0;font-family:var(--font-ar)}
 .field input{font-family:var(--font-body);font-size:19px;font-weight:600;letter-spacing:.03em;height:54px;padding:0 14px;border:2px solid var(--ink);border-radius:0;background:#fff;color:var(--ink);text-transform:uppercase}
 html[dir="rtl"] .field input{font-family:var(--font-ar);text-transform:none}
-.field input::placeholder{color:#84847c;opacity:1}
+.field input::placeholder{color:#66665f;opacity:1}
 .field input:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px var(--lime)}
 .field--num{flex:0 0 148px}
 .pvform__actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:6px}
@@ -273,7 +273,7 @@ html[dir="rtl"] .finder__title{font-family:var(--font-ar);font-weight:900;text-t
 .finder__sub{margin:0;font-size:15px;color:var(--muted-dark)}
 .finder .field{margin:18px 0 18px;color:var(--cream)}
 .finder .field input{width:100%;height:54px;background:var(--ink-2);border:1px solid var(--line-dark);color:var(--cream);text-transform:none}
-.finder .field input::placeholder{color:rgba(239,238,230,.42)}
+.finder .field input::placeholder{color:rgba(239,238,230,.56)}
 .finder .field input:focus{border-color:var(--lime);box-shadow:0 0 0 3px rgba(200,245,60,.4)}
 .finder__out{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;padding-top:16px;border-top:1px solid var(--line-dark)}
 .finder__label{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-dark)}
@@ -356,7 +356,7 @@ html[dir="rtl"] .credit-only-fr{display:none}
 .pmodel__age{font-family:var(--font-display);font-size:32px;line-height:1;text-transform:uppercase;color:var(--lime)}
 html[dir="rtl"] .pmodel__age{font-family:var(--font-ar);font-weight:900;text-transform:none}
 .pmodel__size{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-dark)}
-html[dir="rtl"] .pmodel__size{letter-spacing:0;font-family:var(--font-ar)}
+html[dir="rtl"] .pmodel__size{letter-spacing:0;font-family:var(--font-ar);text-transform:none}
 .range{-webkit-appearance:none;appearance:none;width:100%;height:28px;margin:0;background:transparent;cursor:pointer}
 .range::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(to right,var(--lime) 0,var(--lime) var(--fill,25%),rgba(239,238,230,.24) var(--fill,25%),rgba(239,238,230,.24) 100%)}
 html[dir="rtl"] .range::-webkit-slider-runnable-track{background:linear-gradient(to left,var(--lime) 0,var(--lime) var(--fill,25%),rgba(239,238,230,.24) var(--fill,25%),rgba(239,238,230,.24) 100%)}
@@ -459,6 +459,7 @@ html[dir="rtl"] .agency{font-family:var(--font-ar);letter-spacing:0}
   .ball{width:38px;height:38px}
   .stage__cap{font-size:9px;letter-spacing:.06em}
   .offerbar{flex-direction:column;align-items:flex-start;gap:14px}
+  .offerbar__line{flex:0 0 auto}
   .offerbar .btn{width:100%}
   .story__row{grid-template-columns:1fr;gap:10px}
   .rule{grid-template-columns:1fr;gap:8px}
